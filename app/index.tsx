@@ -1,15 +1,14 @@
-import { Text, View } from "react-native";
+import ThemeButton from "@/components/ui/ThemeButton";
+import { Home } from "lucide-react-native";
+import { View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
-export default function Index() {
+export default function App() {
   return (
-    <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
-      <Text>Edit app/index.tsx to edit this screen.</Text>
-    </View>
+    <SafeAreaView>
+      <View className="flex items-center justify-center max-h-dvh">
+        <ThemeButton title="Click Me" Icon={Home} />
+      </View>
+    </SafeAreaView>
   );
 }
